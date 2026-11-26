@@ -56,7 +56,7 @@ Requires Python 3.10 or newer.
 
 ## License and asset credits
 
-- Source code in `runner.py` is licensed under the [MIT License](LICENSE) (`Copyright (c) 2026 Anand Behera`).
+- Source code in `runner.py` is licensed under the [MIT License](LICENSE) (`Copyright (c) 2026 Anand Kumar Behera`).
 - Game mechanics and base tutorial resources are based on Clear Code's Pygame Runner YouTube tutorial, with local customizations in `runner.py` and `graphics/`.
 - `font/Pixeltype.ttf` is `Copyright thejman0205 2015` (built with FontStruct under the FontStruct Non-Commercial License).
 - Bundled sprites and audio files in `graphics/` and `audio/` remain under their respective creators' terms.
